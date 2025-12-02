@@ -1,0 +1,27 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor/IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Database Files (optional - uncomment if you don't want to track large DB files)
+# *.sql.gz
+# *.sql.zip
+# backup/
+# dumps/
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
+
+# Personal notes (if any)
+notes.txt
+TODO.md
+.scratch/
